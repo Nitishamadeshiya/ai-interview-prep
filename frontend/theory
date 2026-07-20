@@ -1,0 +1,16 @@
+// 4 layers architecture
+
+// UI-> dikhega kya
+// => component
+// => pages
+
+// Hook=> for managing state and api layers
+// => hooks=> useAuth.js
+
+// State=> frontend par data kaha store hoga
+// => auth.context.jsx
+// => ai.context.jsx
+
+// Api-> frontend backend communication 
+// =>auth-> services
+//    => auth.api.js

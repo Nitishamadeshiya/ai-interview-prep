@@ -1,0 +1,184 @@
+:root {
+	--interview-bg-1: #0f172a;
+	--interview-bg-2: #1e293b;
+	--interview-surface: rgba(15, 23, 42, 0.78);
+	--interview-border: rgba(148, 163, 184, 0.35);
+	--interview-text: #e2e8f0;
+	--interview-muted: #94a3b8;
+	--interview-accent: #22d3ee;
+}
+
+.interview {
+	min-height: 100vh;
+	padding: 28px 16px;
+	display: grid;
+	gap: 16px;
+	background:
+		radial-gradient(circle at 10% 10%, #164e63 0%, transparent 35%),
+		radial-gradient(circle at 90% 80%, #0f766e 0%, transparent 32%),
+		linear-gradient(130deg, var(--interview-bg-1), var(--interview-bg-2));
+	color: var(--interview-text);
+}
+
+.interview-header {
+	background: var(--interview-surface);
+	border: 1px solid var(--interview-border);
+	border-radius: 16px;
+	padding: 18px;
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	gap: 14px;
+	backdrop-filter: blur(10px);
+}
+
+.interview-header h1 {
+	flex: 1 1 auto;
+	font-size: 1.3rem;
+	margin: 0;
+}
+
+.match-score {
+	font-weight: 700;
+	color: var(--interview-accent);
+	background: rgba(34, 211, 238, 0.12);
+	border: 1px solid rgba(34, 211, 238, 0.35);
+	border-radius: 999px;
+	padding: 6px 14px;
+}
+
+.download-btn {
+	border: 0;
+	border-radius: 999px;
+	padding: 10px 16px;
+	font-weight: 700;
+	background: linear-gradient(120deg, #06b6d4, #14b8a6);
+	color: #06202a;
+	cursor: pointer;
+	transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.download-btn:hover {
+	transform: translateY(-1px);
+	box-shadow: 0 10px 22px rgba(20, 184, 166, 0.32);
+}
+
+.interview-tabs {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 8px;
+}
+
+.interview-tabs button {
+	border: 1px solid var(--interview-border);
+	background: transparent;
+	color: var(--interview-muted);
+	border-radius: 999px;
+	padding: 8px 16px;
+	cursor: pointer;
+	transition: all 0.2s ease;
+}
+
+.interview-tabs button.active {
+	background: var(--interview-accent);
+	color: #06202a;
+	border-color: var(--interview-accent);
+}
+
+.interview-content {
+	background: var(--interview-surface);
+	border: 1px solid var(--interview-border);
+	border-radius: 16px;
+	padding: 18px;
+	backdrop-filter: blur(10px);
+}
+
+.question-list,
+.plan-list {
+	display: grid;
+	gap: 14px;
+	list-style: none;
+	padding: 0;
+	margin: 0;
+}
+
+.question-card,
+.plan-day {
+	border: 1px solid var(--interview-border);
+	border-radius: 12px;
+	padding: 14px;
+	background: rgba(15, 23, 42, 0.55);
+}
+
+.question-card .question {
+	font-weight: 700;
+	margin-bottom: 8px;
+}
+
+.question-card .intention,
+.question-card .answer {
+	color: var(--interview-muted);
+	margin-top: 4px;
+	line-height: 1.45;
+}
+
+.plan-day h3 {
+	margin-bottom: 8px;
+	color: var(--interview-accent);
+}
+
+.plan-day ul {
+	margin: 0;
+	padding-left: 18px;
+	color: var(--interview-muted);
+	display: grid;
+	gap: 4px;
+}
+
+.skill-list {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 10px;
+	list-style: none;
+	padding: 0;
+	margin: 0;
+}
+
+.skill-tag {
+	border-radius: 999px;
+	padding: 8px 14px;
+	font-weight: 600;
+	border: 1px solid var(--interview-border);
+}
+
+.skill-tag .severity {
+	font-weight: 400;
+	color: var(--interview-muted);
+	margin-left: 4px;
+}
+
+.skill-tag--low {
+	border-color: rgba(34, 197, 94, 0.5);
+	background: rgba(34, 197, 94, 0.12);
+}
+
+.skill-tag--medium {
+	border-color: rgba(234, 179, 8, 0.5);
+	background: rgba(234, 179, 8, 0.12);
+}
+
+.skill-tag--high {
+	border-color: rgba(239, 68, 68, 0.5);
+	background: rgba(239, 68, 68, 0.12);
+}
+
+@media (max-width: 768px) {
+	.interview {
+		padding: 16px 12px;
+	}
+
+	.interview-header {
+		flex-direction: column;
+		align-items: flex-start;
+	}
+}

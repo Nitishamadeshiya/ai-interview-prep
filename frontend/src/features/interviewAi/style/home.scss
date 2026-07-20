@@ -1,0 +1,127 @@
+:root {
+	--home-bg-1: #0f172a;
+	--home-bg-2: #1e293b;
+	--home-surface: rgba(15, 23, 42, 0.78);
+	--home-border: rgba(148, 163, 184, 0.35);
+	--home-text: #e2e8f0;
+	--home-muted: #94a3b8;
+	--home-accent: #22d3ee;
+}
+
+.home {
+	min-height: 100vh;
+	padding: 28px 16px;
+	display: grid;
+	grid-template-columns: 1.1fr 0.9fr;
+	gap: 16px;
+	align-items: stretch;
+	background:
+		radial-gradient(circle at 10% 10%, #164e63 0%, transparent 35%),
+		radial-gradient(circle at 90% 80%, #0f766e 0%, transparent 32%),
+		linear-gradient(130deg, var(--home-bg-1), var(--home-bg-2));
+}
+
+.home > .left,
+.home > .right {
+	width: 100%;
+}
+
+.home > .left,
+.home > .right {
+	background: var(--home-surface);
+	border: 1px solid var(--home-border);
+	border-radius: 16px;
+	box-shadow: 0 18px 40px rgba(2, 6, 23, 0.35);
+	backdrop-filter: blur(10px);
+}
+
+.home > .left {
+	padding: 18px;
+}
+
+.home > .left h1 {
+	color: var(--home-text);
+	font-size: 1.3rem;
+	margin-bottom: 12px;
+}
+
+.home textarea {
+	width: 100%;
+	min-height: 220px;
+	border-radius: 12px;
+	border: 1px solid rgba(148, 163, 184, 0.45);
+	background: rgba(15, 23, 42, 0.7);
+	color: var(--home-text);
+	padding: 14px;
+	outline: none;
+	resize: vertical;
+	font-size: 0.98rem;
+	line-height: 1.45;
+}
+
+.home textarea::placeholder {
+	color: var(--home-muted);
+}
+
+.home textarea:focus {
+	border-color: var(--home-accent);
+	box-shadow: 0 0 0 4px rgba(34, 211, 238, 0.16);
+}
+
+.home > .right {
+	padding: 14px 18px;
+	display: grid;
+	gap: 14px;
+}
+
+.home .input-group {
+	display: grid;
+	gap: 10px;
+	min-height: 64px;
+	border: 1px dashed rgba(148, 163, 184, 0.45);
+	border-radius: 12px;
+	padding: 12px;
+	color: var(--home-muted);
+}
+
+.home .input-group label {
+	color: var(--home-text);
+	font-weight: 600;
+}
+
+.home .generate-btn {
+	margin-top: 6px;
+	border: 0;
+	border-radius: 999px;
+	padding: 12px 18px;
+	font-weight: 700;
+	background: linear-gradient(120deg, #06b6d4, #14b8a6);
+	color: #06202a;
+	cursor: pointer;
+	transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.home .generate-btn:hover {
+	transform: translateY(-1px);
+	box-shadow: 0 10px 22px rgba(20, 184, 166, 0.32);
+}
+
+.home .generate-btn:active {
+	transform: translateY(0);
+}
+
+@media (max-width: 768px) {
+	.home {
+		padding: 16px 12px;
+		grid-template-columns: 1fr;
+	}
+
+	.home > .left,
+	.home > .right {
+		border-radius: 12px;
+	}
+
+	.home textarea {
+		min-height: 180px;
+	}
+}

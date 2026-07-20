@@ -1,0 +1,5 @@
+Basic flow-->app.js me define router-> fir router banao jisme api request do-> agr koi middleware require h to wo banao-> aur fir controller banao usme function define kro aur wo funtion to route me use krlo
+
+
+npm i multer-> for handling pdfs
+npm i pdf-parse-> for reading pdf
